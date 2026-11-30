@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sample Site - Log in</title>
+  <meta name="description" content="Log in or create an account to use the dashboard.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body class="auth-body">
+  <main class="auth-card">
+    <a href="index.html" class="logo">Sample<span>Site</span></a>
+
+    <h1 id="form-title">Log in</h1>
+    <p class="muted" id="form-sub">Welcome back. Enter your details to continue.</p>
+
+    <div id="config-warning" class="alert" hidden>
+      Supabase is not configured yet. Set <code>SUPABASE_URL</code> and <code>SUPABASE_ANON_KEY</code> in <code>js/config.js</code>.
+    </div>
+
+    <form id="auth-form" class="auth-form" novalidate>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+        <small class="error" id="email-error"></small>
+      </div>
+
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="At least 6 characters" autocomplete="current-password" required>
+        <small class="error" id="password-error"></small>
+      </div>
+
+      <button type="submit" class="btn btn-block" id="submit-btn">Log in</button>
+      <p id="auth-status" class="status" role="status" aria-live="polite"></p>
+    </form>
+
+    <p class="switch">
+      <span id="switch-text">Don't have an account?</span>
+      <button type="button" class="link-btn" id="toggle-mode">Sign up</button>
+    </p>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>
