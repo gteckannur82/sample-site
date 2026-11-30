@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sample Site - Contact</title>
+  <meta name="description" content="Get in touch with the Sample Site team.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Sample<span>Site</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <h1>Contact us</h1>
+    <p class="lead">Have a question or want to work together? Send us a message and we will reply within two business days.</p>
+
+    <form id="contact-form" class="contact-form" novalidate>
+      <div class="field">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+        <small class="error" id="name-error"></small>
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        <small class="error" id="email-error"></small>
+      </div>
+
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
+        <small class="error" id="message-error"></small>
+      </div>
+
+      <button type="submit" class="btn">Send message</button>
+      <p id="form-status" class="status" role="status" aria-live="polite"></p>
+    </form>
+
+    <div class="contact-info">
+      <p><strong>Email:</strong> hello@example.com</p>
+      <p><strong>Phone:</strong> (555) 123-4567</p>
+      <p><strong>Address:</strong> 123 Sample Street, Anytown</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span class="year"></span> Sample Site. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sample Site - Home</title>
+  <meta name="description" content="A simple sample website built with plain HTML, CSS and JavaScript.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Sample<span>Site</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <nav class="site-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Welcome to our sample website</h1>
+        <p>This is a simple, responsive starter site built with plain HTML, CSS and JavaScript. Use it as a template for your next project.</p>
+        <a href="contact.html" class="btn">Get in touch</a>
+      </div>
+    </section>
+
+    <section class="container features">
+      <h2>What's included</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="icon">&#9733;</div>
+          <h3>Responsive layout</h3>
+          <p>Looks good on phones, tablets and desktops thanks to flexible CSS grid.</p>
+        </article>
+        <article class="card">
+          <div class="icon">&#9881;</div>
+          <h3>Easy to customize</h3>
+          <p>All colors live in CSS variables, so a theme change takes a single edit.</p>
+        </article>
+        <article class="card">
+          <div class="icon">&#9889;</div>
+          <h3>Lightweight</h3>
+          <p>No frameworks or build tools. Just open the files in a browser and go.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="counter-section">
+      <div class="container counter-wrap">
+        <div class="stat">
+          <span class="count" data-target="128">0</span>
+          <span class="label">Happy visitors</span>
+        </div>
+        <div class="stat">
+          <span class="count" data-target="42">0</span>
+          <span class="label">Projects delivered</span>
+        </div>
+        <div class="stat">
+          <span class="count" data-target="7">0</span>
+          <span class="label">Years experience</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Sample Site. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
