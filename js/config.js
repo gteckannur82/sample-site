@@ -3,8 +3,8 @@
 // Row Level Security policies in supabase/schema.sql.
 // NEVER put the service_role / secret key in this file.
 
-const SUPABASE_URL = "https://YOUR-PROJECT-REF.supabase.co";
-const SUPABASE_ANON_KEY = "YOUR-PUBLISHABLE-KEY";
+const SUPABASE_URL = "https://xfazdcmrmvrssnxjwhqp.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_gmUCnkaJ1PGdiKELJL-a9w_CgWme2Ue";
 
 function isSupabaseConfigured() {
   return !SUPABASE_URL.includes("YOUR-PROJECT-REF") && !SUPABASE_ANON_KEY.includes("YOUR-PUBLISHABLE-KEY");
